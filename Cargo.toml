@@ -1,0 +1,12 @@
+[package]
+name = "hace-cona-cogen"
+version = "0.1.0"
+edition = "2021"
+description = "CONA code generator crate"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "hace_cona_cogen"
+path = "src/lib.rs"
+
+[dependencies]
